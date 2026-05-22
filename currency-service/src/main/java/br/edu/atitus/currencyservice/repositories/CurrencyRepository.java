@@ -7,9 +7,15 @@ import org.springframework.stereotype.Repository;
 import java.util.Optional;
 
 @Repository
-public interface CurrencyRepository extends JpaRepository<CurrencyEntity, Long> {
+public interface CurrencyRepository extends JpaRepository<CurrencyEntity, Long>{
 
     Optional<CurrencyEntity> findBySourceCurrencyAndTargetCurrency(
             String sourceCurrency,
             String targetCurrency);
 }
+
+
+
+
+
+

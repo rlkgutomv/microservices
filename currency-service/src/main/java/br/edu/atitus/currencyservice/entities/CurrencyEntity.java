@@ -24,20 +24,20 @@ public class CurrencyEntity {
         this.id = id;
     }
 
-    public String getSourceCurrency() {
-        return sourceCurrency;
-    }
-
-    public void setSourceCurrency(String sourceCurrency) {
-        this.sourceCurrency = sourceCurrency;
-    }
-
     public String getTargetCurrency() {
         return targetCurrency;
     }
 
     public void setTargetCurrency(String targetCurrency) {
         this.targetCurrency = targetCurrency;
+    }
+
+    public String getSourceCurrency() {
+        return sourceCurrency;
+    }
+
+    public void setSourceCurrency(String sourceCurrency) {
+        this.sourceCurrency = sourceCurrency;
     }
 
     public Double getConversionRate() {
@@ -48,3 +48,8 @@ public class CurrencyEntity {
         this.conversionRate = conversionRate;
     }
 }
+
+
+
+
+
